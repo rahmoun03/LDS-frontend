@@ -1,0 +1,10 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["src/*"],
+      "media/*" : ["public/*"]
+    }
+  },
+  "include": ["src"]
+}

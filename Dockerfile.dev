@@ -1,0 +1,14 @@
+# 🧱 Development Dockerfile
+FROM node:18-alpine
+
+WORKDIR /app
+
+# Copy dependencies and install them
+COPY package*.json ./
+RUN npm install
+
+# Copy your source code
+COPY . .
+
+# Enable hot reload detection inside Docker
+ENV CHOKIDAR_USEPOLLING=true

@@ -1,0 +1,111 @@
+[{
+  "version": "1.0",
+  "image": {
+    "name": "upload/02cdce0832d47d9a9f971cd6db36c5d0810205ac-p.png[0]",
+    "baseName": "02cdce0832d47d9a9f971cd6db36c5d0810205ac-p.png",
+    "format": "PNG",
+    "formatDescription": "PNG",
+    "mimeType": "image/png",
+    "class": "DirectClass",
+    "geometry": {
+      "width": 800,
+      "height": 480,
+      "x": 0,
+      "y": 0
+    },
+    "units": "Undefined",
+    "type": "GrayscaleAlpha",
+    "baseType": "Undefined",
+    "endianness": "Undefined",
+    "colorspace": "Gray",
+    "depth": 8,
+    "baseDepth": 16,
+    "channelDepth": {
+      "alpha": 1,
+      "gray": 1
+    },
+    "pixels": 768000,
+    "channelStatistics": {
+      "alpha": {
+        "min": 255,
+        "max": 255,
+        "mean": 255,
+        "median": 255,
+        "standardDeviation": 0,
+        "kurtosis": -3,
+        "skewness": 0,
+        "entropy": 0
+      },
+      "gray": {
+        "min": 0,
+        "max": 255,
+        "mean": 238.84,
+        "median": 255,
+        "standardDeviation": 56.067,
+        "kurtosis": 10.947,
+        "skewness": -3.5055,
+        "entropy": 0.13666
+      }
+    },
+    "renderingIntent": "Undefined",
+    "gamma": 0.45455,
+    "chromaticity": {
+      "redPrimary": {
+        "x": 0.64,
+        "y": 0.33
+      },
+      "greenPrimary": {
+        "x": 0.3,
+        "y": 0.6
+      },
+      "bluePrimary": {
+        "x": 0.15,
+        "y": 0.06
+      },
+      "whitePrimary": {
+        "x": 0.3127,
+        "y": 0.329
+      }
+    },
+    "matteColor": "#BDBDBD",
+    "backgroundColor": "#FFFFFF",
+    "borderColor": "#DFDFDF",
+    "transparentColor": "#00000000",
+    "interlace": "None",
+    "intensity": "Undefined",
+    "compose": "Over",
+    "pageGeometry": {
+      "width": 800,
+      "height": 480,
+      "x": 0,
+      "y": 0
+    },
+    "dispose": "Undefined",
+    "iterations": 0,
+    "compression": "Zip",
+    "orientation": "Undefined",
+    "properties": {
+      "date:create": "2025-12-08T16:10:55+00:00",
+      "date:modify": "2025-12-08T16:10:55+00:00",
+      "date:timestamp": "2025-12-08T16:10:55+00:00",
+      "png:bKGD": "chunk was found (see Background color, above)",
+      "png:cHRM": "chunk was found (see Chromaticity, above)",
+      "png:gAMA": "gamma=0.45455 (See Gamma, above)",
+      "png:IHDR.bit-depth-orig": "16",
+      "png:IHDR.bit_depth": "16",
+      "png:IHDR.color-type-orig": "4",
+      "png:IHDR.color_type": "4 (GrayAlpha)",
+      "png:IHDR.interlace_method": "0 (Not interlaced)",
+      "png:IHDR.width,height": "800, 480",
+      "png:text": "2 tEXt/zTXt/iTXt chunks were found",
+      "signature": "04cbf42cc4fd1128960cf687bf09530219d7f3045216ae0cbec1e005331ecfcf"
+    },
+    "tainted": false,
+    "filesize": "63853B",
+    "numberPixels": "384000",
+    "pixelsPerSecond": "19.106MB",
+    "userTime": "0.040u",
+    "elapsedTime": "0:01.020",
+    "version": "ImageMagick 7.1.0-52 Q8 x86 04ee6ce:20221106 https://imagemagick.org"
+  }
+}]

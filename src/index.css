@@ -1,0 +1,202 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+
+
+@layer utilities {
+	/* Chrome, Safari and Opera */
+	.no-scrollbar::-webkit-scrollbar {
+		display: none;
+	}
+
+	/* IE, Edge and Firefox */
+	.no-scrollbar {
+    -ms-overflow-style: none;  /* IE and Edge */
+		scrollbar-width: none;  /* Firefox */
+	}
+} 
+
+@font-face {
+  font-family: 'Audiowide';
+  src: url('./assets/fonts/Audiowide/Audiowide-Regular.ttf');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Syne';
+  src: url('./assets/fonts/Syne/Syne-VariableFont_wght.ttf');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Montserrat';
+  src: url('./assets/fonts/Montserrat/Montserrat-VariableFont_wght.ttf');
+  font-weight: 400;
+  font-display: block;
+}
+
+@font-face {
+  font-family: 'JetBrains';
+  src: url('./assets/fonts/JetBrainsMono-2.304/fonts/variable/JetBrainsMono[wght].ttf');
+  font-weight: 400;
+  font-display: swap;
+}
+
+
+/* for hints */
+@keyframes swipe {
+  0% {
+    transform: translateX(-40px);
+    opacity: 0;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(40px);
+    opacity: 0;
+  }
+}
+
+.swipe-hand {
+  font-size: 2rem;
+  animation: swipe 1.8s infinite ease-in-out;
+}
+
+
+
+body {
+  
+  margin: 0;
+  
+  display: flex;
+  
+  place-items: center;
+  /* overflow-x: hidden; */
+
+  width: 100%;
+
+  height: 100vh;
+  background: white;
+  /* font-family: "Montserrat"; */
+}
+
+/* @media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+  }
+} */
+@keyframes spin-slow {
+  0% { transform: rotate(0deg);}
+  100% { transform: rotate(360deg);}
+}
+.animate-spin-slow {
+  animation: spin-slow 2s linear infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }
+}
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+.animate-fadeIn {
+  animation: fadeIn 1.5s ease-out forwards;
+}
+
+@theme {
+  --color-secondary-50: #e6e9f0;
+  --color-secondary-100: #6696FF;
+  --color-secondary-200: #5B86E5;
+  --color-secondary-300: #4F76CB;
+  --color-secondary-400: #4466B1;
+  --color-secondary-500: #385697;
+  --color-secondary-600: #2D467D;
+  --color-secondary-700: #213663;
+  --color-secondary-800: #162649;
+  --color-secondary-900: #0A162F;
+
+  --color-primary-50: #f5cbb6ff;
+  --color-primary-100: #FFA375;
+  --color-primary-200: #FF8F58;
+  --color-primary-300: #FF7C3A;
+  --color-primary-400: #FF681D;
+  --color-primary-500: #FF5500;
+  --color-primary-600: #E64D00;
+  --color-primary-700: #CC4400;
+  --color-primary-800: #B33C00;
+  --color-primary-900: #852f04;
+
+  --color-hive-10: #FF5500;
+  --color-hive-20: #FF6F00;
+}
+
+
+.astro-mask-wrapper {
+  -webkit-mask-image: url('./images/astroMask.webp');
+  -webkit-mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  -webkit-mask-size: 360%;
+
+  mask-image: url('./images/astroMask.webp');
+  mask-repeat: no-repeat;
+  mask-position: center;
+  mask-size: 360%;
+}
+
+.astro-glass::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    circle at 60% 30%,
+    rgba(255,255,255, 1),
+    transparent 40%
+  );
+  mix-blend-mode: screen;
+}
+
+@supports not (mask-image: url("")) {
+  .astro-mask-wrapper {
+    clip-path: circle(45% at 50% 45%);
+  }
+}
+
+
+/* 
+@theme dark {
+  --color-secondary-50: #1b1f27;
+  --color-secondary-100: #4a6fff;
+  --color-secondary-200: #3f5ec5;
+  --color-secondary-300: #344dab;
+  --color-secondary-400: #2a3d91;
+  --color-secondary-500: #202d77;
+  --color-secondary-600: #16215d;
+  --color-secondary-700: #0c1543;
+  --color-secondary-800: #050a29;
+  --color-secondary-900: #020515;
+
+  --color-primary-50: #ffdccb;
+  --color-primary-100: #ffb899;
+  --color-primary-200: #ff9466;
+  --color-primary-300: #ff7033;
+  --color-primary-400: #ff5500;
+  --color-primary-500: #e64d00;
+  --color-primary-600: #cc4400;
+  --color-primary-700: #b33c00;
+  --color-primary-800: #992f00;
+  --color-primary-900: #661f00;
+
+  --color-hive-10: #ff6f00;
+  --color-hive-20: #ff8800;
+} */

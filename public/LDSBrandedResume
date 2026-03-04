@@ -1,0 +1,78 @@
+% LDS Candidate Resume Template
+% Inspired by HiveXperience & NoveXperience branding
+
+\documentclass[a4paper,10pt]{article}
+\usepackage{geometry}
+\geometry{margin=1in}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{hyperref}
+\usepackage{setspace}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+
+\definecolor{ldsblue}{HTML}{192A56}
+\definecolor{ldsred}{HTML}{E74C3C}
+\definecolor{ldsorange}{HTML}{F39C12}
+
+\titleformat{\section}{\color{ldsblue}\Large\bfseries}{}{0em}{}
+\titleformat{\subsection}{\color{ldsblue}\bfseries}{}{0em}{}
+
+\begin{document}
+
+{\Huge \textbf{Candidate Resume}}\\
+\vspace{0.5em}
+\textcolor{ldsred}{Role:} \textbf{Full-Stack Developer (React / Django)}\\
+
+\vspace{1em}
+
+\section*{Education}
+\begin{itemize}[leftmargin=*]
+  \item \textbf{B.Sc. in Computer Science} — XYZ University (2019–2023)\\
+  Focus: Software Engineering, Systems Architecture
+\end{itemize}
+
+\section*{Professional Experience}
+\begin{itemize}[leftmargin=*]
+  \item \textbf{Software Engineer, HiveXperience by LDS} — 2023–Present\\
+  - Developed and maintained scalable React applications with Django APIs.\\
+  - Integrated real-time WebSocket features for live job-matching platform.\\
+  - Collaborated with UI/UX and data teams to optimize the candidate experience.
+
+  \item \textbf{Backend Developer Intern, NoveXperience by LDS} — 2022\\
+  - Contributed to a project management tool with Django Rest Framework.\\
+  - Implemented secure authentication and testing workflows.
+\end{itemize}
+
+\section*{Key Projects}
+\begin{itemize}[leftmargin=*]
+  \item \textbf{AI-powered Candidate Matcher (HiveXperience)}\\
+  Built smart job-candidate matching based on CV parsing and semantic scoring.
+
+  \item \textbf{Tournament Platform (Internal Hackathon)}\\
+  Developed a gamified tournament app with Three.js and Django Channels.
+
+  \item \textbf{Company Onboarding Tool (NoveXperience)}\\
+  Created a lightweight internal portal for onboarding new talent at scale.
+\end{itemize}
+
+\section*{Skills}
+\begin{itemize}[leftmargin=*]
+  \item \textbf{Languages:} Python, JavaScript, TypeScript, HTML/CSS, SQL
+  \item \textbf{Frameworks:} React, Django, Node.js, Tailwind CSS
+  \item \textbf{Tools:} Git, Docker, PostgreSQL, WebSockets, REST APIs
+  \item \textbf{Others:} CI/CD (GitLab), Unit Testing, Agile/Scrum
+\end{itemize}
+
+\section*{Languages}
+\begin{itemize}[leftmargin=*]
+  \item \textbf{French:} Native
+  \item \textbf{English:} Fluent
+  \item \textbf{Arabic:} Professional
+\end{itemize}
+
+\vspace{1em}
+{\small \textcolor{gray}{Resume generated in alignment with LDS brand values — Excellence, Innovation, and Client-Centered Growth.}}
+
+\end{document}
